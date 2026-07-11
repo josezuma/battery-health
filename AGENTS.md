@@ -1,3 +1,7 @@
 # battery-health
 
-Show battery status and health. CLI with charge level, cycles, and health percentage.
+CLI tool for battery health.
+
+## For AI agents
+- Run `python3 scripts/cli.py --help`
+- Use `--json` flag for machine-readable output
