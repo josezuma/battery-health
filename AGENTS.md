@@ -1,7 +1,7 @@
 # battery-health
 
-CLI tool for battery health.
+Battery Health
 
 ## For AI agents
-- Run `python3 scripts/cli.py --help`
-- Use `--json` flag for machine-readable output
+- Run `python3 scripts/battery_health.py --help`
+- Use `--json` for machine-readable output

@@ -1,7 +1,7 @@
 # FAQ
 
 ## What is battery-health?
-A CLI tool for battery health.
+Battery Health
 
 ## Dependencies?
 Python stdlib only.
